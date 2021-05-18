@@ -16,9 +16,10 @@
 |14.|Do u want that decorative to have auto functioning or manual?|manually||:heavy_check_mark:|
 |15.|Any  extra features would you like to add?|A tiny instrumental music system, if it fits right in the budget||:heavy_check_mark:|
 
-### After Interacting With Client
- We can conclude it as,
- An interactive artefact must be designed with in INR 5000 . It must be compact as much as possible as 2ft x 2ft x 2ft . This product must be theme based
+## After Interacting With Client
+ ### We can conclude it as,
+ 
+An interactive artefact must be designed with in INR 5000 . It must be compact as much as possible as 2ft x 2ft x 2ft . This product must be theme based
  and must contain abstract designs on the outer part of it which is supported by a battery and this must weigh less than 2 kilograms at its maximum.This 
  artefact must enclosed transparently which makes it to be safe from kids around it. .The functioning of this product must be manual with an instrumental 
  music setup in the product.
