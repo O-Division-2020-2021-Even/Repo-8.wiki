@@ -4,7 +4,7 @@
 
 ***
 ### Decorative is intended to look pretty or attractive. 
-### AUTOMATA : A moving mechanical device made in imitation of a human being, animals, and other abstract concepts. Which explains a story related to it.
+### AUTOMATA : A moving mechanical device made in imitation of a human being, animals, and other abstract concepts. Which depicts a certain design or theme.
 
 ***
 ## Introduction: 
