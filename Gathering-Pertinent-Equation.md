@@ -17,6 +17,26 @@ Based on automata theory there have been various machines and mechanisms created
 
 ![](https://i.ytimg.com/vi/JTYKed1-RGc/maxresdefault.jpg)
 
+|COMPONENTS|Mechanism|
+|----------|---------|
+|battery| provides backup|
+|motor| makes the connectors move which in turn moves he parts of the automata|
+|adruino music box| produces instrumental music|
+|wood/fibre |outer surface of the automata |
+|hinges| makes the parts of the body to move smoothly
+|wooden or fibre connectors | connects the parts to be moved to the motor
+|LED lighting| which will be turned on during the operations performed |
+
+
+
+
+
+
+
+
+
+
+
 ###  Importance 
 
 It has improved the quality and consistency of products. Products have become better and free from any manufacturing defects
