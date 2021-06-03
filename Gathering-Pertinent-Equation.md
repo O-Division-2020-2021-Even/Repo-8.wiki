@@ -13,9 +13,9 @@ Based on automata theory there have been various machines and mechanisms created
 
 ## The Existing Solutions or Designs of Automata
 
-![](https://c1.staticflickr.com/3/2659/4105886925_491b69bac2_b.jpg)
+![](https://i.ytimg.com/vi/atozWkjc_Gw/maxresdefault.jpg)
 
-![](https://www.lumberjocks.com/assets/pictures/projects/123682.jpg)
+![](https://i.ytimg.com/vi/JTYKed1-RGc/maxresdefault.jpg)
 
 ###  Importance 
 
