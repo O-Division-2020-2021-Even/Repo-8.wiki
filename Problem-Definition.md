@@ -16,6 +16,7 @@
 |14.|Do u want that decorative to have auto functioning or manual?|Auto functioning||:heavy_check_mark:|
 |15.|Any  extra features would you like to add?|A tiny instrumental music system, if it fits right in the budget||:heavy_check_mark:|
 
+
 ## After Interacting With Client
  ### We can conclude it as,
  
