@@ -16,6 +16,27 @@
 |14.|Do u want that decorative to have auto functioning or manual?|Auto functioning||:heavy_check_mark:|
 |15.|Any  extra features would you like to add?|A tiny instrumental music system, if it fits right in the budget||:heavy_check_mark:|
 
+### LIST OF OBJECTIVES
+* Interactive gym theme based artefact 
+* The artefact must be placable on a shelf 
+* The artefact must be  safe from kids
+* Usage of vibrant and enclosed  transparently 
+
+### Problem definition 1
+ 
+  
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## After Interacting With Client
  ### We can conclude it as,
