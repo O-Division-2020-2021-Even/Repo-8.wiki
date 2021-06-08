@@ -15,7 +15,7 @@
 
 ***
 ## Function Tree
-![](https://github.com/O-Division-2020-2021-Even/Repo-8/blob/main/Screenshot%20(438).png)
+<img src="https://github.com/O-Division-2020-2021-Even/Repo-8/blob/main/function_tree.png?raw=true" width="1280" height="720">
 
 
 
