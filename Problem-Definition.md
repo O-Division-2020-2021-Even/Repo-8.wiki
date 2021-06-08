@@ -2,7 +2,7 @@
 |------|---------|-------|----------|---------|-----------|
 |1.    |how much space should the decorative occupy?|2ft x 2ft x 2ft|||:heavy_check_mark:|
 |2.|What kind of decorative do you prefer?|An interactive gym theme based artefact|:heavy_check_mark:||||
-|3.|Do you want it to be theme based? like abstract or graphical works?|yes,make it fitness centre theme based|:heavy_check_mark:|
+|3.|Do you want it to be theme based?|yes,make it fitness centre theme based|:heavy_check_mark:|
 |4.|What must be the budget of the decorative?|Less than INR5000|||:heavy_check_mark:|
 |5.|How that decorative must be powered?(battery supported,electrically powered)|battery supported||:heavy_check_mark:||
 |6.|Do you want it to be interactive?|interactive||:heavy_check_mark:|
