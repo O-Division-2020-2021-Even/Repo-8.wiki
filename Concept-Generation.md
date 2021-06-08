@@ -27,8 +27,8 @@
 |||![](https://upload.wikimedia.org/wikipedia/commons/5/56/6x_AA_battery_holder_with_DC_plug.jpg)|![](https://www.industrial-electronics.com/images/elec4_15-2ab.jpg)|\
 |2.|movement of hands and legs|hinges|connectors|pulleys|
 |||![](https://cabaret.co.uk/wp-content/uploads/2012/06/00-Wooden-Knee-Joint.jpg)|![](https://m.media-amazon.com/images/I/71Hz1I986zL._AC_SS450_.jpg)|![](https://i.ytimg.com/vi/5amir8BpfHM/hqdefault.jpg)|
-|3.|tools and models|wood|fibre|dried clay|chrome metal|
-|||![](https://i.ebayimg.com/images/g/e-oAAOxy3zNSg4rG/s-l300.jpg)|![](https://images-na.ssl-images-amazon.com/images/I/41qr8f03dsL.jpg)||![](https://i.pinimg.com/originals/7b/e5/68/7be56869af1bd6a237fdf4fe256bd014.jpg)|
+|3.|tools and models|wood|fibre|chrome metal|
+|||![](https://i.ebayimg.com/images/g/e-oAAOxy3zNSg4rG/s-l300.jpg)|![](https://images-na.ssl-images-amazon.com/images/I/41qr8f03dsL.jpg)|![](https://i.pinimg.com/originals/7b/e5/68/7be56869af1bd6a237fdf4fe256bd014.jpg)|
 |4.|musical system|one button mp3 player|arduino music box|
 |||![](http://sc02.alicdn.com/kf/Hfa1b7bcd32b942779c6173424fd5b444u/238318517/Hfa1b7bcd32b942779c6173424fd5b444u.jpg)|![](https://hackster.imgix.net/uploads/attachments/1115350/20200428_210726_AL0sMbZdrl.jpg?auto=compress%2Cformat&w=680&h=510&fit=max)|
 |5.|lighting system|led lights wires and battery|neon lamps|
