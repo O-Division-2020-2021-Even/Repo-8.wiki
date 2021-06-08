@@ -6,10 +6,10 @@
 |1.|the decorative should be interactive|accepting commands from the user|
 |||movement of the models|
 |||intiate moment with button|
-|2.|the decorative should be moving|demonstrating gym excercises|
+|2.|It should depict the exercises performed in a fitness centre |demonstrating gym excercises|
 |||moment of hands and legs|
 |||movement of tools|
-|3.|the decorative should have extra features|include musical instrument|
+|3.|the decorative should have extra features| include musical instrument|
 |||installing LED lights|
 
 
