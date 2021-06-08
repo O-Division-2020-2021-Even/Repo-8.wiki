@@ -43,3 +43,9 @@
 ## CONCEPTUAL DESIGN
 Concept 1
 ![](https://github.com/O-Division-2020-2021-Even/Repo-8/blob/main/WhatsApp%20Image%202021-06-07%20at%2022.32.27%20(3).jpeg)
+
+Concept 2
+![](https://github.com/O-Division-2020-2021-Even/Repo-8/blob/main/WhatsApp%20Image%202021-06-07%20at%2022.32.27%20(2).jpeg)
+
+Concept 3
+![](
