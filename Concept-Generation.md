@@ -42,4 +42,4 @@
 
 ## CONCEPTUAL DESIGN
 Concept 1
-![](blob:https://web.whatsapp.com/e7e4695d-567e-4b5b-9cfa-c5ba752ec935)
+![](https://github.com/O-Division-2020-2021-Even/Repo-8/blob/main/WhatsApp%20Image%202021-06-07%20at%2022.32.27%20(3).jpeg)
