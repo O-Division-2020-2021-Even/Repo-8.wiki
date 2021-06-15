@@ -22,28 +22,34 @@
 * The artefact must be  safe from kids
 * Usage of vibrant and enclosed  transparently 
 
-### Problem definition 1
- 
-  
+## Problem definition 1.1
+ decorative should be attractive representing the people doing exercise or working in a gym with music and a beautiful light system. And it should be safe for the kids and attractive .
+
+### LIST OF FUNCTIONS 
+* The decorative is battery supported 
+* There must be a depiction of the movement of the hands and legs to show the various activities performed at the gym.
+* It must contain music system enclosed within .
+* There should be a lighting arrangement done on the outer surface of the product.
+
+## Problem Definition 1.2
+Decorative must be  attractive representing the people doing exercise or working in a gym with music and a beautiful light system. And it should be safe for the kids and attractive .  The decorative must depict various activities or exercises performed at the gym/fitness center with a tiny inbuilt music system and aesthetic led lighting on the outer surface of the product.
+
+###  LIST OF CONSTRAINTS 
+* Artefact must occupy 2ft x 2ft x 2ft of  space.
+* This design must be constructed within INR5000.
+* The maximum weight of this design must be within 5kilograms.
+
+## Problem Definition 1.3
+
+Decorative must be  attractive representing the people doing exercise or working in a gym with music and a beautiful light system. And it should be safe for the kids and attractive .  The decorative must depict various activities or exercises performed at the gym/fitness center with a tiny inbuilt music system and aesthetic led lighting on the outer surface of the product. This artefact must occupy the space of 2ft x 2ft x 2ft and it must be designed within inr5000 . This product must weigh within 5 kilograms or less and delivered within 3 to 4 months.
 
 
-
-
-
-
-
-
-
-
-
-
-
-## After Interacting With Client
+  ## After Interacting With Client
  ### We can conclude it as,
  
-An interactive and attractive artefact must be designed within INR 5000 . It must be compact  as 2ft x 2ft x 2ft . This product must be theme based
- which is  supported by a battery and this must weigh less than 2 kilograms .This 
- artefact must be  enclosed with transparent casing which makes it safe from kids  .The functioning of this product must be automatic with an instrumental  music setup in the product.
+An interactive and attractive artefact must be designed within INR 5000 . It must be compact such that it occupies a space of 2ft x 2ft x 2ft . This product must be fitness center theme based
+ which will be  supported by a battery and which will depict the various activities/exercises performed at  gym through the movement of hands and legs and the gym equipment. This artefact  must weigh less than 5 kilograms .This 
+ artefact must be  enclosed with transparent casing which makes it safe from kids  .The functioning of this product must be automatic with an instrumental  music setup in the product with an aesthetic look of led lighting on the outer surface.
  
 
 
